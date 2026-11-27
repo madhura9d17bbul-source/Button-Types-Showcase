@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Button Types Showcase</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Button Types Showcase</h1>
+        <p>Explore different buttons, their purposes and how they work.</p>
+    </header>
+
+    <main class="container">
+
+        <div class="card">
+            <h2>1. Primary Button</h2>
+            <p><b>Purpose:</b> Used for the main action on a webpage.</p>
+            <p><b>Usage:</b> Submit forms, save details or continue.</p>
+            <button class="primary" onclick="showMessage('Primary button clicked!')">
+                Submit
+            </button>
+        </div>
+
+        <div class="card">
+            <h2>2. Secondary Button</h2>
+            <p><b>Purpose:</b> Used for supporting actions.</p>
+            <p><b>Usage:</b> Cancel, go back or view more details.</p>
+            <button class="secondary" onclick="showMessage('Secondary button clicked!')">
+                Cancel
+            </button>
+        </div>
+
+        <div class="card">
+            <h2>3. Outline Button</h2>
+            <p><b>Purpose:</b> Provides an alternative action with a simple design.</p>
+            <p><b>Usage:</b> View details or explore additional options.</p>
+            <button class="outline" onclick="showMessage('You selected View Details!')">
+                View Details
+            </button>
+        </div>
+
+        <div class="card">
+            <h2>4. Danger Button</h2>
+            <p><b>Purpose:</b> Represents an important or destructive action.</p>
+            <p><b>Usage:</b> Delete files or remove records.</p>
+            <button class="danger" onclick="deleteItem()">
+                Delete
+            </button>
+        </div>
+
+        <div class="card">
+            <h2>5. Toggle Button</h2>
+            <p><b>Purpose:</b> Switches between two states.</p>
+            <p><b>Usage:</b> Enable or disable settings.</p>
+            <button id="toggleBtn" class="toggle" onclick="toggleButton()">
+                OFF
+            </button>
+        </div>
+
+        <div class="card">
+            <h2>6. Counter Button</h2>
+            <p><b>Purpose:</b> Increases or decreases a value.</p>
+            <p><b>Usage:</b> Quantity selection and counting.</p>
+            <div class="counter">
+                <button onclick="changeCount(-1)">-</button>
+                <span id="count">0</span>
+                <button onclick="changeCount(1)">+</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>7. Loading Button</h2>
+            <p><b>Purpose:</b> Shows that an action is being processed.</p>
+            <p><b>Usage:</b> Form submission and data processing.</p>
+            <button id="loadBtn" class="loading" onclick="loadAction()">
+                Start Process
+            </button>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Interactive Button Showcase | Learn and Explore</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
